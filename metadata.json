@@ -1,0 +1,5 @@
+{
+  "name": "猫咪BMI测评建议系统",
+  "description": "一个极简平面风格的猫咪BMI指数测评工具，提供针对不同品种、年龄段的专业养护与健康建议。",
+  "requestFramePermissions": []
+}
